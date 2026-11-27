@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Obsidian local files
+.obsidian/
+.trash/
+
+# Course slides & private materials (do not commit/push)
+Not_Include/
